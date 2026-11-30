@@ -3,7 +3,7 @@ title: "Home"
 aliases: ["/home/"]
 
 hero_eyebrow: "Ottawa — Traditional Martial Arts"
-hero_title: "Karate. Kobudō. Shaolin. For every age, from day one."
+hero_title: "Karate. Kobudō. Shaolin Kung Fu. For every age, from day one."
 hero_description: "A real dōjō floor in Ottawa — building focus, confidence, and honest self-defense skill, one class at a time. Kids, teens, and adults all train here."
 hero_cta_primary: "Book a Free Trial Class"
 hero_cta_primary_url: "/contact/"
@@ -20,7 +20,7 @@ practice_title: "Three martial arts. One dōjō, one community."
 practice_lede: "Not sure which one's for you? Most students start with karate and branch out once they're comfortable — your free trial class can be in any of the three."
 
 floor_title: "A real 2,000&nbsp;sq&nbsp;ft training floor."
-floor_lede: "This is our actual dōjō in Ottawa — not a converted yoga studio or a corner of a gym. Room enough for karate lines, kobudō weapon drills, and kung fu forms, side by side."
+floor_lede: "This is our actual dōjō in Ottawa — not a converted yoga studio or a corner of a gym. Room enough for karate lines, kobudō weapon drills, and Shaolin Kung Fu forms, side by side."
 floor_image: "/images/dojo-floor-duotone.jpg"
 floor_image_alt: "East Wind Budo training floor, with the dōjō kun scroll on the back wall"
 floor_image_caption: "Our floor — Ottawa"
