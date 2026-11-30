@@ -3,7 +3,7 @@ title: "Home"
 aliases: ["/home/"]
 
 hero_eyebrow: "Ottawa — Traditional Martial Arts"
-hero_title: "Karate. Kobudō. Kung Fu. For every age, from day one."
+hero_title: "Karate. Kobudō. Shaolin. For every age, from day one."
 hero_description: "A real dōjō floor in Ottawa — building focus, confidence, and honest self-defense skill, one class at a time. Kids, teens, and adults all train here."
 hero_cta_primary: "Book a Free Trial Class"
 hero_cta_primary_url: "/contact/"
